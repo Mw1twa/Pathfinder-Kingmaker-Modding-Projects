@@ -16,7 +16,7 @@ The goal is to keep everything organised in one place, with new additions, updat
 
 **NoToggleLimit:**   Removes or increases restrictions on how many toggleable abilities or effects can be active.
 
-**UnhiddenItems:**   Allows characters to access or use items that would normally be hidden or restricted.
+**UnhiddenItems:**   Shows unlootable items in your inventory.
 
 **GiantWeaponWielder:**   Allows characters to wield oversized or giant weapons that would normally be restricted.
 

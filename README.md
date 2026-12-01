@@ -10,7 +10,7 @@ The goal is to keep everything organised in one place, with new additions, updat
 
 📁 Mod Collection
 
-**GiantWeaponWielder:**   Allows characters to wield oversized or giant weapons that would normally be restricted.
+**GiantWeaponWielder:**   Allows characters to wield oversized or giant weapons that would normally be restricted in one hand.
 
 **ThunderingClawBuffs:**   Modifies or improves buffs associated with Thundering Claw, potentially enhancing its effects.
 
@@ -18,7 +18,6 @@ The goal is to keep everything organised in one place, with new additions, updat
 
 **UnhiddenItems:**   Shows unlootable items in your inventory.
 
-**GiantWeaponWielder:**   Allows characters to wield oversized or giant weapons that would normally be restricted.
 
 Happy modding! 🛠️
 

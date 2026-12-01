@@ -20,8 +20,5 @@ The goal is to keep everything organised in one place, with new additions, updat
 
 **GiantWeaponWielder:**   Allows characters to wield oversized or giant weapons that would normally be restricted.
 
-
-More mods will be added as the collection grows.
-
 Happy modding! 🛠️
 

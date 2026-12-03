@@ -18,6 +18,8 @@ The goal is to keep everything organised in one place, with new additions, updat
 
 **UnhiddenItems:**   Shows unlootable items in your inventory.
 
+**ValeriePortraitLock:**   Locks Valerie's portrait setting from changing due to the story.
+
 
 Happy modding! 🛠️
 
